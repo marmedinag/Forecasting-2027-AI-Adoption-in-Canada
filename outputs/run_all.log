@@ -1,0 +1,644 @@
+AI adoption reproduction | 2026-12-13T20:52:12.476312+00:00
+Python: 3.12.10 | C:\Users\Mariana\Desktop\final-paper-mariana-medina\.venv\Scripts\python.exe
+Repository: C:\Users\Mariana\Desktop\final-paper-mariana-medina
+
+[1/16] scripts/01_data_preparation.py
+   REF_DATE                        GEO  ...  TERMINATED  DECIMALS
+0      2024  Newfoundland and Labrador  ...         NaN         1
+1      2024  Newfoundland and Labrador  ...         NaN         1
+2      2024  Newfoundland and Labrador  ...         NaN         1
+3      2024  Newfoundland and Labrador  ...         NaN         1
+4      2024  Newfoundland and Labrador  ...         NaN         1
+
+[5 rows x 16 columns]
+(360, 16)
+REF_DATE                                                                                                                                  int64
+GEO                                                                                                                                         str
+DGUID                                                                                                                                       str
+Business characteristics                                                                                                                    str
+Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months        str
+UOM                                                                                                                                         str
+UOM_ID                                                                                                                                    int64
+SCALAR_FACTOR                                                                                                                               str
+SCALAR_ID                                                                                                                                 int64
+VECTOR                                                                                                                                      str
+COORDINATE                                                                                                                                  str
+VALUE                                                                                                                                   float64
+STATUS                                                                                                                                      str
+SYMBOL                                                                                                                                  float64
+TERMINATED                                                                                                                              float64
+DECIMALS                                                                                                                                  int64
+dtype: object
+<class 'pandas.DataFrame'>
+RangeIndex: 360 entries, 0 to 359
+Data columns (total 16 columns):
+ #   Column                                                                                                                                Non-Null Count  Dtype  
+---  ------                                                                                                                                --------------  -----  
+ 0   REF_DATE                                                                                                                              360 non-null    int64  
+ 1   GEO                                                                                                                                   360 non-null    str    
+ 2   DGUID                                                                                                                                 360 non-null    str    
+ 3   Business characteristics                                                                                                              360 non-null    str    
+ 4   Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months  360 non-null    str    
+ 5   UOM                                                                                                                                   360 non-null    str    
+ 6   UOM_ID                                                                                                                                360 non-null    int64  
+ 7   SCALAR_FACTOR                                                                                                                         360 non-null    str    
+ 8   SCALAR_ID                                                                                                                             360 non-null    int64  
+ 9   VECTOR                                                                                                                                360 non-null    str    
+ 10  COORDINATE                                                                                                                            360 non-null    str    
+ 11  VALUE                                                                                                                                 350 non-null    float64
+ 12  STATUS                                                                                                                                360 non-null    str    
+ 13  SYMBOL                                                                                                                                0 non-null      float64
+ 14  TERMINATED                                                                                                                            0 non-null      float64
+ 15  DECIMALS                                                                                                                              360 non-null    int64  
+dtypes: float64(3), int64(4), str(9)
+memory usage: 112.7 KB
+['REF_DATE', 'GEO', 'DGUID', 'Business characteristics', 'Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months', 'UOM', 'UOM_ID', 'SCALAR_FACTOR', 'SCALAR_ID', 'VECTOR', 'COORDINATE', 'VALUE', 'STATUS', 'SYMBOL', 'TERMINATED', 'DECIMALS']
+['REF_DATE', 'GEO', 'DGUID', 'Business characteristics', 'Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months', 'UOM', 'UOM_ID', 'SCALAR_FACTOR', 'SCALAR_ID', 'VECTOR', 'COORDINATE', 'VALUE', 'STATUS', 'SYMBOL', 'TERMINATED', 'DECIMALS']
+['REF_DATE', 'GEO', 'DGUID', 'Business characteristics', 'Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months', 'UOM', 'UOM_ID', 'SCALAR_FACTOR', 'SCALAR_ID', 'VECTOR', 'COORDINATE', 'VALUE', 'STATUS', 'SYMBOL', 'TERMINATED', 'DECIMALS']
+   REF_DATE                        GEO  ...  TERMINATED  DECIMALS
+0      2024  Newfoundland and Labrador  ...         NaN         1
+1      2024  Newfoundland and Labrador  ...         NaN         1
+2      2024  Newfoundland and Labrador  ...         NaN         1
+3      2024  Newfoundland and Labrador  ...         NaN         1
+4      2024  Newfoundland and Labrador  ...         NaN         1
+
+[5 rows x 16 columns]
+(1080, 16)
+<class 'pandas.DataFrame'>
+RangeIndex: 1080 entries, 0 to 1079
+Data columns (total 16 columns):
+ #   Column                                                                                                                                Non-Null Count  Dtype  
+---  ------                                                                                                                                --------------  -----  
+ 0   REF_DATE                                                                                                                              1080 non-null   int64  
+ 1   GEO                                                                                                                                   1080 non-null   str    
+ 2   DGUID                                                                                                                                 1080 non-null   str    
+ 3   Business characteristics                                                                                                              1080 non-null   str    
+ 4   Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months  1080 non-null   str    
+ 5   UOM                                                                                                                                   1080 non-null   str    
+ 6   UOM_ID                                                                                                                                1080 non-null   int64  
+ 7   SCALAR_FACTOR                                                                                                                         1080 non-null   str    
+ 8   SCALAR_ID                                                                                                                             1080 non-null   int64  
+ 9   VECTOR                                                                                                                                1080 non-null   str    
+ 10  COORDINATE                                                                                                                            1080 non-null   str    
+ 11  VALUE                                                                                                                                 1056 non-null   float64
+ 12  STATUS                                                                                                                                1080 non-null   str    
+ 13  SYMBOL                                                                                                                                0 non-null      float64
+ 14  TERMINATED                                                                                                                            0 non-null      float64
+ 15  DECIMALS                                                                                                                              1080 non-null   int64  
+dtypes: float64(3), int64(4), str(9)
+memory usage: 337.7 KB
+REF_DATE
+2024    360
+2025    360
+2026    360
+Name: count, dtype: int64
+<ArrowStringArray>
+[                           'Agriculture, forestry, fishing and hunting [11]',
+                         'Mining, quarrying, and oil and gas extraction [21]',
+                                                          'Construction [23]',
+                                                      'Manufacturing [31-33]',
+                                                       'Wholesale trade [41]',
+                                                       'Retail trade [44-45]',
+                                     'Transportation and warehousing [48-49]',
+                                   'Information and cultural industries [51]',
+                                                 'Finance and insurance [52]',
+                                    'Real estate and rental and leasing [53]',
+                       'Professional, scientific and technical services [54]',
+ 'Administrative and support, waste management and remediation services [56]',
+                                     'Health care and social assistance [62]',
+                                    'Arts, entertainment and recreation [71]',
+                                       'Accommodation and food services [72]',
+                         'Other services (except public administration) [81]',
+                 'Non-profit organizations serving households or individuals',
+                                'Non-profit organizations serving businesses']
+Length: 18, dtype: str
+<ArrowStringArray>
+[                      'Yes, business used AI for producing goods or delivering services over the last 12 months',
+ 'No, business or organization did not use AI for producing goods or delivering services over the last 12 months']
+Length: 2, dtype: str
+<ArrowStringArray>
+['Newfoundland and Labrador',      'Prince Edward Island',
+               'Nova Scotia',             'New Brunswick',
+                    'Quebec',                   'Ontario',
+                  'Manitoba',              'Saskatchewan',
+                   'Alberta',          'British Columbia']
+Length: 10, dtype: str
+STATUS
+A     334
+B     218
+C     200
+D     174
+E     130
+F      22
+..      2
+Name: count, dtype: int64
+[CHECK] data/processed/Combined_2024_2026.csv: regenerated
+[OK] 01_data_preparation.py
+
+[2/16] scripts/02_data_preparation.py
+Unique AI responses before filtering: <ArrowStringArray>
+[                      'Yes, business used AI for producing goods or delivering services over the last 12 months',
+ 'No, business or organization did not use AI for producing goods or delivering services over the last 12 months']
+Length: 2, dtype: str
+
+Total rows after cleaning: 478
+Unique industries count: 16
+
+Sample rows:
+    year                   province  ...  VALUE  ai_adoption
+0   2024  Newfoundland and Labrador  ...    0.0        0.000
+2   2024  Newfoundland and Labrador  ...    0.0        0.000
+4   2024  Newfoundland and Labrador  ...    0.0        0.000
+6   2024  Newfoundland and Labrador  ...    0.0        0.000
+8   2024  Newfoundland and Labrador  ...    0.0        0.000
+10  2024  Newfoundland and Labrador  ...    4.2        0.042
+12  2024  Newfoundland and Labrador  ...    2.4        0.024
+14  2024  Newfoundland and Labrador  ...   10.1        0.101
+16  2024  Newfoundland and Labrador  ...   14.4        0.144
+18  2024  Newfoundland and Labrador  ...    8.9        0.089
+
+[10 rows x 5 columns]
+
+Saved clean dataset to 'clean_ai_adoption.csv'
+[CHECK] data/processed/clean_ai_adoption.csv: 478 rows
+[OK] 02_data_preparation.py
+
+[3/16] scripts/diagnostics/check_missing_480.py
+Filas duplicadas (province, industry, year): 0
+Total de filas actuales: 478
+
+Combinaciones faltantes (2):
+ - ('Prince Edward Island', 'Information and cultural industries [51]', np.int64(2025))
+ - ('Prince Edward Island', 'Mining, quarrying, and oil and gas extraction [21]', np.int64(2024))
+[OK] diagnostics/check_missing_480.py
+
+[4/16] scripts/03_eda.py
+--- Dataset Structure ---
+Shape (rows, cols): (478, 5)
+year             int64
+province           str
+industry           str
+VALUE          float64
+ai_adoption    float64
+dtype: object
+
+Missing values per column:
+ year           0
+province       0
+industry       0
+VALUE          0
+ai_adoption    0
+dtype: int64
+
+--- Center ---
+Mean:              0.1215
+Median:            0.0820
+5% Trimmed Mean:   0.1085
+
+--- Spread ---
+Std Dev (ddof=1):  0.1273
+Variance (ddof=1): 0.0162
+Q1 (25%):          0.0240
+Q3 (75%):          0.1737
+IQR (Q3 - Q1):     0.1497
+
+--- Shape ---
+Skewness:          1.4897
+
+--- Average AI Adoption by Year ---
+      count      mean  median
+year                         
+2024    159  0.063233   0.033
+2025    159  0.112937   0.070
+2026    160  0.187787   0.138
+
+Saved plots: 'eda_histogram.png' and 'eda_boxplot_year.png'
+[CHECK] outputs/figures/eda_histogram.png: regenerated
+[CHECK] outputs/figures/eda_boxplot_year.png: regenerated
+[OK] 03_eda.py
+
+[5/16] scripts/04_model_selection.py
+Training rows (70%): 334 | Test rows (30%): 144
+
+--- Model Comparison on 30% Test Set ---
+       Model  Test_RMSE  Test_R2
+OLS (Linear)   0.078695 0.607485
+       Ridge   0.079692 0.597469
+       Lasso   0.080809 0.586115
+  ElasticNet   0.080873 0.585458
+[OK] 04_model_selection.py
+
+[6/16] scripts/05_predict_canada_2027.py
+Raw predictions outside [0, 1]: 0
+--- Average Predicted 2027 AI Adoption by Province ---
+province
+Quebec                       0.287299
+British Columbia             0.260799
+Nova Scotia                  0.253153
+New Brunswick                0.251716
+Alberta                      0.247445
+Prince Edward Island         0.244860
+Ontario                      0.241737
+Saskatchewan                 0.234674
+Manitoba                     0.225299
+Newfoundland and Labrador    0.219403
+
+Saved all 160 predictions to 'canada_2027_predictions.csv'
+[CHECK] outputs/tables/canada_2027_predictions.csv: 160 rows
+[OK] 05_predict_canada_2027.py
+
+[7/16] scripts/diagnostics/check_overfitting.py
+=== 1. PRUEBA CONJUNTA DE INTERACCIONES (WALD TEST) ===
+                     chi2         P>chi2  df constraint
+Intercept       18.479800   1.717147e-05              1
+C(industry)    556.724494  5.455947e-109             15
+C(province)     37.469176   2.169844e-05              9
+t               26.519139   2.609400e-07              1
+C(industry):t  114.458608   2.235248e-17             15
+
+=== 2. COMPARACIÓN OUT-OF-TIME (2026 RMSE) ===
+OLS Interacción:          0.0923
+Ridge Interacción (a=1.0): 0.0869
+Ridge Interacción (a=5.0): 0.1003
+Ridge Interacción (a=10.0): 0.1133
+
+=== 3. SANITY CHECK: PREDICCIONES NACIONALES 2027 (%) ===
+industry
+Information and cultural industries [51]                                      65.49
+Finance and insurance [52]                                                    57.78
+Professional, scientific and technical services [54]                          47.20
+Health care and social assistance [62]                                        34.55
+Real estate and rental and leasing [53]                                       28.29
+Arts, entertainment and recreation [71]                                       23.82
+Retail trade [44-45]                                                          20.62
+Manufacturing [31-33]                                                         16.76
+Other services (except public administration) [81]                            16.48
+Accommodation and food services [72]                                          16.34
+Construction [23]                                                             15.92
+Mining, quarrying, and oil and gas extraction [21]                            12.85
+Administrative and support, waste management and remediation services [56]    12.84
+Wholesale trade [41]                                                          10.15
+Transportation and warehousing [48-49]                                         8.85
+Agriculture, forestry, fishing and hunting [11]                                6.51
+Name: pred_2027, dtype: float64
+[OK] diagnostics/check_overfitting.py
+
+[8/16] scripts/diagnostics/diagnostics_and_baseline.py
+Baseline Ingenuo (t-1 -> t) RMSE: 0.1228
+Temporal OLS RMSE: 0.0992
+RMSE reduction vs baseline: 19.22%
+Predicciones dentro de la muestra fuera de [0, 1]: 48
+Predicciones 2027 fuera de [0, 1]: 0
+Breusch-Pagan p-value: 3.2966e-13 (Si < 0.05 hay heterocedasticidad -> usar errores robustos HC3)
+Observaciones influyentes (Cook's D > 0.0084): 30 de 478
+
+--- OLS with HC3 Robust Standard Errors ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            ai_adoption   R-squared:                       0.656
+Model:                            OLS   Adj. R-squared:                  0.637
+Method:                 Least Squares   F-statistic:                     27.19
+Date:                Sun, 13 Dec 2026   Prob (F-statistic):           2.80e-74
+Time:                        15:52:42   Log-Likelihood:                 562.68
+No. Observations:                 478   AIC:                            -1073.
+Df Residuals:                     452   BIC:                            -964.9
+Df Model:                          25                                         
+Covariance Type:                  HC3                                         
+=======================================================================================================================================================
+                                                                                          coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+const                                                                                -126.5140      9.359    -13.518      0.000    -144.907    -108.121
+year                                                                                    0.0625      0.005     13.522      0.000       0.053       0.072
+province_British Columbia                                                               0.0134      0.017      0.767      0.443      -0.021       0.048
+province_Manitoba                                                                      -0.0221      0.017     -1.304      0.193      -0.056       0.011
+province_New Brunswick                                                                  0.0043      0.017      0.247      0.805      -0.030       0.038
+province_Newfoundland and Labrador                                                     -0.0280      0.016     -1.717      0.087      -0.060       0.004
+province_Nova Scotia                                                                    0.0057      0.017      0.345      0.730      -0.027       0.038
+province_Ontario                                                                       -0.0057      0.016     -0.360      0.719      -0.037       0.025
+province_Prince Edward Island                                                          -0.0026      0.019     -0.137      0.891      -0.040       0.035
+province_Quebec                                                                         0.0399      0.017      2.304      0.022       0.006       0.074
+province_Saskatchewan                                                                  -0.0128      0.018     -0.718      0.473      -0.048       0.022
+industry_Administrative and support, waste management and remediation services [56]     0.0355      0.015      2.351      0.019       0.006       0.065
+industry_Agriculture, forestry, fishing and hunting [11]                               -0.0328      0.013     -2.516      0.012      -0.058      -0.007
+industry_Arts, entertainment and recreation [71]                                        0.0897      0.020      4.522      0.000       0.051       0.129
+industry_Construction [23]                                                           6.667e-05      0.013      0.005      0.996      -0.025       0.025
+industry_Finance and insurance [52]                                                     0.2054      0.024      8.664      0.000       0.159       0.252
+industry_Health care and social assistance [62]                                         0.0949      0.018      5.151      0.000       0.059       0.131
+industry_Information and cultural industries [51]                                       0.2817      0.028      9.977      0.000       0.226       0.337
+industry_Manufacturing [31-33]                                                          0.0206      0.013      1.590      0.113      -0.005       0.046
+industry_Mining, quarrying, and oil and gas extraction [21]                            -0.0001      0.016     -0.009      0.993      -0.031       0.031
+industry_Other services (except public administration) [81]                             0.0215      0.013      1.632      0.103      -0.004       0.047
+industry_Professional, scientific and technical services [54]                           0.2070      0.018     11.598      0.000       0.172       0.242
+industry_Real estate and rental and leasing [53]                                        0.0906      0.016      5.783      0.000       0.060       0.121
+industry_Retail trade [44-45]                                                           0.0296      0.015      1.991      0.047       0.000       0.059
+industry_Transportation and warehousing [48-49]                                        -0.0104      0.014     -0.734      0.463      -0.038       0.017
+industry_Wholesale trade [41]                                                           0.0290      0.018      1.615      0.107      -0.006       0.064
+==============================================================================
+Omnibus:                       20.082   Durbin-Watson:                   1.904
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               25.526
+Skew:                           0.392   Prob(JB):                     2.87e-06
+Kurtosis:                       3.816   Cond. No.                     5.02e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 5.02e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+--- 2027 Industry Confidence Intervals (%) ---
+                                                     mean  ...  mean_ci_upper
+industry                                                   ...               
+Accommodation and food services [72]                18.02  ...          20.66
+Administrative and support, waste management an...  21.58  ...          24.46
+Agriculture, forestry, fishing and hunting [11]     14.75  ...          17.36
+Arts, entertainment and recreation [71]             27.00  ...          30.94
+Construction [23]                                   18.03  ...          20.62
+Finance and insurance [52]                          38.56  ...          43.15
+Health care and social assistance [62]              27.52  ...          31.33
+Information and cultural industries [51]            46.19  ...          51.74
+Manufacturing [31-33]                               20.09  ...          22.77
+Mining, quarrying, and oil and gas extraction [21]  18.01  ...          21.27
+Other services (except public administration) [81]  20.17  ...          22.78
+Professional, scientific and technical services...  38.72  ...          42.25
+Real estate and rental and leasing [53]             27.09  ...          30.27
+Retail trade [44-45]                                20.98  ...          24.06
+Transportation and warehousing [48-49]              16.99  ...          19.71
+Wholesale trade [41]                                20.92  ...          24.50
+
+[16 rows x 3 columns]
+[CHECK] outputs/tables/industry_2027_confidence_intervals.csv: regenerated
+[OK] diagnostics/diagnostics_and_baseline.py
+
+[9/16] scripts/diagnostics/temporal_validation.py
+persistence: 0.1232
+drift: 0.1017
+additive: 0.0992
+interaction: 0.0923
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            ai_adoption   R-squared:                       0.738
+Model:                            OLS   Adj. R-squared:                  0.714
+Method:                 Least Squares   F-statistic:                     29.73
+Date:                Sun, 13 Dec 2026   Prob (F-statistic):           1.43e-55
+Time:                        15:52:44   Log-Likelihood:                 627.32
+No. Observations:                 478   AIC:                            -1173.
+Df Residuals:                     437   BIC:                            -1002.
+Df Model:                          40                                         
+Covariance Type:              cluster                                         
+===============================================================================================================================================================
+                                                                                                  coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                       0.0560      0.013      4.299      0.000       0.030       0.082
+C(industry)[T.Administrative and support, waste management and remediation services [56]]       0.0355      0.013      2.641      0.008       0.009       0.062
+C(industry)[T.Agriculture, forestry, fishing and hunting [11]]                                 -0.0328      0.013     -2.524      0.012      -0.058      -0.007
+C(industry)[T.Arts, entertainment and recreation [71]]                                          0.0897      0.020      4.522      0.000       0.051       0.129
+C(industry)[T.Construction [23]]                                                             6.667e-05      0.012      0.006      0.996      -0.024       0.024
+C(industry)[T.Finance and insurance [52]]                                                       0.2054      0.017     11.912      0.000       0.172       0.239
+C(industry)[T.Health care and social assistance [62]]                                           0.0949      0.021      4.609      0.000       0.055       0.135
+C(industry)[T.Information and cultural industries [51]]                                         0.2817      0.026     10.945      0.000       0.231       0.332
+C(industry)[T.Manufacturing [31-33]]                                                            0.0206      0.014      1.493      0.135      -0.006       0.048
+C(industry)[T.Mining, quarrying, and oil and gas extraction [21]]                               0.0008      0.015      0.051      0.959      -0.029       0.031
+C(industry)[T.Other services (except public administration) [81]]                               0.0215      0.011      1.876      0.061      -0.001       0.044
+C(industry)[T.Professional, scientific and technical services [54]]                             0.2070      0.017     12.155      0.000       0.174       0.240
+C(industry)[T.Real estate and rental and leasing [53]]                                          0.0906      0.017      5.332      0.000       0.057       0.124
+C(industry)[T.Retail trade [44-45]]                                                             0.0296      0.016      1.843      0.065      -0.002       0.061
+C(industry)[T.Transportation and warehousing [48-49]]                                          -0.0104      0.013     -0.793      0.428      -0.036       0.015
+C(industry)[T.Wholesale trade [41]]                                                             0.0290      0.015      1.871      0.061      -0.001       0.059
+C(province)[T.British Columbia]                                                                 0.0134      0.016      0.815      0.415      -0.019       0.045
+C(province)[T.Manitoba]                                                                        -0.0221      0.012     -1.877      0.060      -0.045       0.001
+C(province)[T.New Brunswick]                                                                    0.0043      0.016      0.260      0.795      -0.028       0.036
+C(province)[T.Newfoundland and Labrador]                                                       -0.0280      0.011     -2.443      0.015      -0.051      -0.006
+C(province)[T.Nova Scotia]                                                                      0.0057      0.015      0.390      0.697      -0.023       0.034
+C(province)[T.Ontario]                                                                         -0.0057      0.013     -0.451      0.652      -0.031       0.019
+C(province)[T.Prince Edward Island]                                                            -0.0020      0.016     -0.126      0.899      -0.033       0.029
+C(province)[T.Quebec]                                                                           0.0399      0.015      2.598      0.009       0.010       0.070
+C(province)[T.Saskatchewan]                                                                    -0.0128      0.014     -0.912      0.362      -0.040       0.015
+t                                                                                               0.0541      0.011      5.150      0.000       0.034       0.075
+C(industry)[T.Administrative and support, waste management and remediation services [56]]:t    -0.0353      0.016     -2.208      0.027      -0.067      -0.004
+C(industry)[T.Agriculture, forestry, fishing and hunting [11]]:t                               -0.0328      0.012     -2.662      0.008      -0.057      -0.009
+C(industry)[T.Arts, entertainment and recreation [71]]:t                                       -0.0075      0.025     -0.303      0.762      -0.056       0.041
+C(industry)[T.Construction [23]]:t                                                             -0.0021      0.015     -0.140      0.889      -0.032       0.028
+C(industry)[T.Finance and insurance [52]]:t                                                     0.1045      0.020      5.131      0.000       0.065       0.144
+C(industry)[T.Health care and social assistance [62]]:t                                         0.0436      0.019      2.262      0.024       0.006       0.081
+C(industry)[T.Information and cultural industries [51]]:t                                       0.1049      0.031      3.411      0.001       0.045       0.165
+C(industry)[T.Manufacturing [31-33]]:t                                                         -0.0082      0.014     -0.581      0.561      -0.036       0.020
+C(industry)[T.Mining, quarrying, and oil and gas extraction [21]]:t                            -0.0179      0.020     -0.878      0.380      -0.058       0.022
+C(industry)[T.Other services (except public administration) [81]]:t                            -0.0100      0.017     -0.589      0.556      -0.043       0.023
+C(industry)[T.Professional, scientific and technical services [54]]:t                           0.0508      0.021      2.467      0.014       0.010       0.091
+C(industry)[T.Real estate and rental and leasing [53]]:t                                        0.0144      0.016      0.919      0.358      -0.016       0.045
+C(industry)[T.Retail trade [44-45]]:t                                                           0.0066      0.015      0.426      0.670      -0.024       0.037
+C(industry)[T.Transportation and warehousing [48-49]]:t                                        -0.0323      0.015     -2.149      0.032      -0.062      -0.003
+C(industry)[T.Wholesale trade [41]]:t                                                          -0.0455      0.020     -2.269      0.023      -0.085      -0.006
+==============================================================================
+Omnibus:                       46.407   Durbin-Watson:                   1.995
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               76.311
+Skew:                           0.636   Prob(JB):                     2.69e-17
+Kurtosis:                       4.489   Cond. No.                         21.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[OK] diagnostics/temporal_validation.py
+
+[10/16] scripts/diagnostics/temporal_validation_matched.py
+
+--- Temporal evaluation: same 159 keys for every model ---
+          model   n     rmse  rmse_reduction_vs_persistence_pct
+    persistence 159 0.122785                           0.000000
+          drift 159 0.139610                         -13.703526
+   additive_ols 159 0.099190                          19.216473
+interaction_ols 159 0.092065                          25.019065
+Pooled training drift: 0.050975
+Drift fallback used for 1 cells:
+            province                                           industry
+Prince Edward Island Mining, quarrying, and oil and gas extraction [21]
+All predictions clipped to [0,1]; all regressions fitted on 2024–2025 only.
+[CHECK] outputs/tables/temporal_validation_matched_metrics.csv: regenerated
+[CHECK] outputs/tables/temporal_validation_matched_predictions.csv: regenerated
+[OK] diagnostics/temporal_validation_matched.py
+
+[11/16] scripts/06_market_sizing.py
+GDP columns: ['REF_DATE', 'GEO', 'DGUID', 'Prices', 'North American Industry Classification System (NAICS)', 'UOM', 'UOM_ID', 'SCALAR_FACTOR', 'SCALAR_ID', 'VECTOR', 'COORDINATE', 'VALUE', 'STATUS', 'SYMBOL', 'TERMINATED', 'DECIMALS']
+
+Matched rows after merge: 160
+
+--- QUEBEC 2027: Top Industries by AI Market Potential (Millions CAD) ---
+                                                                  industry  predicted_2027_adoption  gdp_millions  ai_market_potential_m
+                                   Real estate and rental and leasing [53]                 0.311535       51640.0           16087.648789
+                      Professional, scientific and technical services [54]                 0.427901       35984.7           15397.900136
+                                    Health care and social assistance [62]                 0.315835       43240.3           13656.784567
+                                                Finance and insurance [52]                 0.426301       30445.6           12978.999050
+                                                     Manufacturing [31-33]                 0.241535       52796.1           12752.086986
+                                  Information and cultural industries [51]                 0.502572       15014.0            7545.618578
+                                                         Construction [23]                 0.220968       31702.6            7005.259259
+                                                      Retail trade [44-45]                 0.250468       26649.7            6674.896338
+                                                      Wholesale trade [41]                 0.249868       24935.1            6230.482892
+                                    Transportation and warehousing [48-49]                 0.210535       19188.0            4039.738665
+Administrative and support, waste management and remediation services [56]                 0.256435       11901.1            3051.854289
+                        Other services (except public administration) [81]                 0.242401        9325.3            2260.464901
+                                      Accommodation and food services [72]                 0.220901        9298.7            2054.094977
+                        Mining, quarrying, and oil and gas extraction [21]                 0.220762        6174.6            1363.115182
+                           Agriculture, forestry, fishing and hunting [11]                 0.188135        6251.2            1176.067259
+                                   Arts, entertainment and recreation [71]                 0.310635        3531.2            1096.913039
+
+--- CANADA BENCHMARK: Total AI Market Potential by Province (Millions CAD) ---
+province
+Ontario                      208576.309311
+Quebec                       113371.924908
+British Columbia              77240.340860
+Alberta                       77115.914340
+Saskatchewan                  15575.179484
+Manitoba                      13844.794324
+Nova Scotia                   10217.618484
+New Brunswick                  7478.226539
+Newfoundland and Labrador      5454.683424
+Prince Edward Island           1551.879221
+
+Saved full results to 'canada_2027_market_sizing.csv'
+Saved strategic matrix chart to 'quebec_strategic_matrix.png'
+[CHECK] outputs/tables/canada_2027_market_sizing.csv: regenerated
+[OK] 06_market_sizing.py
+
+[12/16] scripts/07_summary_and_charts.py
+=== DATA REVIEW: AI ADOPTION (2024-2026) ===
+Total Observations: 478 | Missing Values: 0
+
+--- Center ---
+Mean:             0.1215
+Median:           0.0820
+5% Trimmed Mean:  0.1085
+
+--- Spread ---
+Std Dev (ddof=1): 0.1273
+Variance:         0.0162
+Q1 (25%):         0.0240
+Q3 (75%):         0.1737
+IQR (Q3 - Q1):    0.1497
+
+--- Shape ---
+Skewness:         1.4897
+
+Charts saved successfully:
+- chart1_distribution_histogram.png
+- chart2_adoption_by_year.png
+- chart3_quebec_top10_market.png
+- chart4_canada_benchmark.png
+[CHECK] outputs/figures/chart1_distribution_histogram.png: regenerated
+[CHECK] outputs/figures/chart2_adoption_by_year.png: regenerated
+[CHECK] outputs/figures/chart4_canada_benchmark.png: regenerated
+[OK] 07_summary_and_charts.py
+
+[13/16] scripts/08_build_us_tech_dependency.py
+--- US Technology Services Dependency by Canadian Industry (OECD ICIO 2024) ---
+                                                                  industry  us_tech_dep_pct
+                                  Information and cultural industries [51]         1.373999
+                                                Finance and insurance [52]         0.843878
+                      Professional, scientific and technical services [54]         0.532343
+                        Other services (except public administration) [81]         0.369337
+Administrative and support, waste management and remediation services [56]         0.326988
+                                   Arts, entertainment and recreation [71]         0.263046
+                                      Accommodation and food services [72]         0.179115
+                                    Health care and social assistance [62]         0.160434
+                                    Transportation and warehousing [48-49]         0.152571
+                                                      Retail trade [44-45]         0.146640
+                                                      Wholesale trade [41]         0.146640
+                        Mining, quarrying, and oil and gas extraction [21]         0.133009
+                                                     Manufacturing [31-33]         0.086406
+                                                         Construction [23]         0.064492
+                                   Real estate and rental and leasing [53]         0.055921
+                           Agriculture, forestry, fishing and hunting [11]         0.028140
+
+Saved to 'us_tech_dependency_by_naics.csv'
+[CHECK] data/processed/us_tech_dependency_by_naics.csv: regenerated
+[OK] 08_build_us_tech_dependency.py
+
+[14/16] scripts/09_merge_and_strategy.py
+--- Canada 2027: AI Market Potential vs. US Tech Dependency ---
+                                                                  industry  predicted_2027_adoption  ai_market_potential_m  us_tech_dep_pct                                                 strategic_quadrant
+                                   Real estate and rental and leasing [53]                 0.270874           85610.334683         0.055921                 Q2: High Market & Low US Dep (Domestic Greenfield)
+                                                Finance and insurance [52]                 0.385641           70766.300551         0.843878 Q1: High Market & High US Dep (Competitive Capture / Substitution)
+                      Professional, scientific and technical services [54]                 0.387241           68176.488580         0.532343 Q1: High Market & High US Dep (Competitive Capture / Substitution)
+                                    Health care and social assistance [62]                 0.275174           53899.236837         0.160434 Q1: High Market & High US Dep (Competitive Capture / Substitution)
+                                                     Manufacturing [31-33]                 0.200874           42390.860085         0.086406                 Q2: High Market & Low US Dep (Domestic Greenfield)
+                                  Information and cultural industries [51]                 0.461912           39314.912018         1.373999 Q1: High Market & High US Dep (Competitive Capture / Substitution)
+                                                         Construction [23]                 0.180307           31505.610576         0.064492                 Q2: High Market & Low US Dep (Domestic Greenfield)
+                                                      Wholesale trade [41]                 0.209207           27537.756085         0.146640                 Q2: High Market & Low US Dep (Domestic Greenfield)
+                                                      Retail trade [44-45]                 0.209807           26811.449966         0.146640                         Q4: Low Market & Low US Dep (Low Priority)
+                        Mining, quarrying, and oil and gas extraction [21]                 0.180101           21394.726279         0.133009                         Q4: Low Market & Low US Dep (Low Priority)
+                                    Transportation and warehousing [48-49]                 0.169874           18212.209947         0.152571                         Q4: Low Market & Low US Dep (Low Priority)
+Administrative and support, waste management and remediation services [56]                 0.215774           13803.676569         0.326988            Q3: Niche Market & High US Dep (Specialized Tech Niche)
+                                      Accommodation and food services [72]                 0.180241            9847.026887         0.179115            Q3: Niche Market & High US Dep (Specialized Tech Niche)
+                        Other services (except public administration) [81]                 0.201741            9295.247563         0.369337            Q3: Niche Market & High US Dep (Specialized Tech Niche)
+                           Agriculture, forestry, fishing and hunting [11]                 0.147474            6650.198704         0.028140                         Q4: Low Market & Low US Dep (Low Priority)
+                                   Arts, entertainment and recreation [71]                 0.269974            5210.835566         0.263046            Q3: Niche Market & High US Dep (Specialized Tech Niche)
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+
+Saved clean chart to 'canada_ai_vs_us_dependency.png'
+
+--- H3: Spearman Rank Correlation ---
+Spearman rho: 0.0397
+P-value: 0.8838
+[CHECK] outputs/tables/canada_2027_strategy_with_us_dep.csv: regenerated
+[CHECK] outputs/figures/canada_ai_vs_us_dependency.png: regenerated
+[OK] 09_merge_and_strategy.py
+
+[15/16] scripts/10_q3_validation_canada.py
+'Canada' aggregate row not found. Averaging across 10 provinces/territories.
+
+Matched industries: 16
+Pearson Correlation (r):      0.9438
+Spearman Rank Correlation:    0.9118
+
+--- Canada 2027 Validation: OLS Prediction vs. Q3 2026 Survey Plans ---
+                                                                  industry  predicted_2027_adoption  q3_2026_planned  diff_pred_vs_plan
+                                  Information and cultural industries [51]                 0.461912           0.4320           0.029912
+                      Professional, scientific and technical services [54]                 0.387241           0.5201          -0.132859
+                                                Finance and insurance [52]                 0.385641           0.4125          -0.026859
+                                    Health care and social assistance [62]                 0.275174           0.2772          -0.002026
+                                   Real estate and rental and leasing [53]                 0.270874           0.2313           0.039574
+                                   Arts, entertainment and recreation [71]                 0.269974           0.2204           0.049574
+Administrative and support, waste management and remediation services [56]                 0.215774           0.1986           0.017174
+                                                      Retail trade [44-45]                 0.209807           0.1289           0.080907
+                                                      Wholesale trade [41]                 0.209207           0.1761           0.033107
+                        Other services (except public administration) [81]                 0.201741           0.1628           0.038941
+                                                     Manufacturing [31-33]                 0.200874           0.2160          -0.015126
+                                                         Construction [23]                 0.180307           0.1409           0.039407
+                                      Accommodation and food services [72]                 0.180241           0.1520           0.028241
+                        Mining, quarrying, and oil and gas extraction [21]                 0.180101           0.1378           0.042301
+                                    Transportation and warehousing [48-49]                 0.169874           0.1058           0.064074
+                           Agriculture, forestry, fishing and hunting [11]                 0.147474           0.0960           0.051474
+
+Saved to 'canada_2027_q3_validation.csv'
+[CHECK] outputs/tables/canada_2027_q3_validation.csv: regenerated
+[OK] 10_q3_validation_canada.py
+
+[16/16] scripts/11_paper_outputs.py
+| Industry | 2026 observed (%) | 2027 projected (%) | 95% CI (%) | Economic scale (CAD bn, chained 2017) | Direct US IT exposure (%) | Quadrant |
+| --- | --- | --- | --- | --- | --- | --- |
+| Real estate and rental and leasing | 21.59 | 27.09 | 23.91–30.27 | 85.61 | 0.0559 | Q2 |
+| Finance and insurance | 40.78 | 38.56 | 33.98–43.15 | 70.77 | 0.8439 | Q1 |
+| Professional, scientific and technical services | 35.88 | 38.72 | 35.20–42.25 | 68.18 | 0.5323 | Q1 |
+| Health care and social assistance | 25.47 | 27.52 | 23.70–31.33 | 53.90 | 0.1604 | Q1 |
+| Manufacturing | 11.62 | 20.09 | 17.41–22.77 | 42.39 | 0.0864 | Q2 |
+| Information and cultural industries | 49.98 | 46.19 | 40.64–51.74 | 39.31 | 1.3740 | Q1 |
+| Construction | 11.51 | 18.03 | 15.44–20.62 | 31.51 | 0.0645 | Q2 |
+| Wholesale trade | 8.35 | 20.92 | 17.34–24.50 | 27.54 | 0.1466 | Q2 |
+| Retail trade | 15.52 | 20.98 | 17.90–24.06 | 26.81 | 0.1466 | Q4 |
+| Mining, quarrying, and oil and gas extraction | 9.88 | 18.01 | 14.75–21.27 | 21.39 | 0.1330 | Q4 |
+| Transportation and warehousing | 7.67 | 16.99 | 14.27–19.71 | 18.21 | 0.1526 | Q4 |
+| Administrative and support, waste management and remediation services | 10.91 | 21.58 | 18.70–24.46 | 13.80 | 0.3270 | Q3 |
+| Accommodation and food services | 12.29 | 18.02 | 15.39–20.66 | 9.85 | 0.1791 | Q3 |
+| Other services (except public administration) | 13.58 | 20.17 | 17.57–22.78 | 9.30 | 0.3693 | Q3 |
+| Agriculture, forestry, fishing and hunting | 4.68 | 14.75 | 12.13–17.36 | 6.65 | 0.0281 | Q4 |
+| Arts, entertainment and recreation | 20.75 | 27.00 | 23.06–30.94 | 5.21 | 0.2630 | Q3 |
+Created Table 3 and Figure A5. Median thresholds: 27.1746, 0.156502.
+[CHECK] outputs/tables/table3_industry_prioritization.csv: regenerated
+[CHECK] outputs/tables/table3_industry_prioritization.tsv: regenerated
+[CHECK] outputs/tables/table3_industry_prioritization.md: regenerated
+[CHECK] outputs/figures/figure_A5_strategic_matrix.png: regenerated
+[OK] 11_paper_outputs.py
+
+PIPELINE COMPLETE: 16/16 scripts executed successfully.
+Principal output files were regenerated; panel and prediction row counts passed.
+Compare the numerical results in the log and output tables with the paper.
+Log: C:\Users\Mariana\Desktop\final-paper-mariana-medina\outputs\run_all.log
